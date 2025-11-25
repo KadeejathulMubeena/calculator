@@ -1,0 +1,12 @@
+.screen{
+    border-radius: 20px;
+    border-color: rgb(114, 113, 113);
+    background-color: rgb(67, 67, 67);
+    height: 70px;
+    width: 97%;
+    color: aliceblue;
+    font-size: xx-large;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

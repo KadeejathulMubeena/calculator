@@ -1,0 +1,23 @@
+.button{
+    background-color: rgb(67, 67, 67);
+    cursor: pointer;
+    font-size: larger;
+    color: aliceblue;
+}
+.button:hover{
+    background-color: rgb(133, 132, 132);
+    color:  rgb(34, 34, 34);
+    border-color: rgb(144, 144, 144);
+}
+
+.equal{
+    background-color: rgb(255, 33, 33);
+    grid-column: 3/5;
+    color: aliceblue;
+    font-size: x-large;
+}
+.equal:hover{
+    background-color: rgb(253, 62, 62);
+    border-color: rgb(254, 55, 55);
+
+}
